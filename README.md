@@ -4,4 +4,4 @@
 
 # workflow
 
-1. to create workflow first create folder name /gitihub/workflows
+1. to create workflow first create folder name .gitihub/workflows
