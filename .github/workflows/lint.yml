@@ -1,3 +1,4 @@
+
 name: Auto Linter
 
 on:
@@ -13,12 +14,9 @@ jobs:
       - name: Clone the code
         uses: actions/checkout@v4
 
-      - name: Install Linter
-        run: |
-          pip install clang-tools
-          pip install cpp-linter==2.21.0
-
       - name: Run C++ Linter
         uses: cpp-linter/cpp-linter-action@v2
         with:
+          version: "21"
           style: file
+          tidy-checks: ""
