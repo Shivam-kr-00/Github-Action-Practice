@@ -1,0 +1,24 @@
+name: Auto Linter
+
+on:
+  push:
+    paths:
+      - "**/*.cpp"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone the code
+        uses: actions/checkout@v4
+
+      - name: Install Linter
+        run: |
+          pip install clang-tools
+          pip install cpp-linter==2.21.0
+
+      - name: Run C++ Linter
+        uses: cpp-linter/cpp-linter-action@v2
+        with:
+          style: file
