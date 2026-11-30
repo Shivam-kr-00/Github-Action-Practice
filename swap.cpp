@@ -1,7 +1,7 @@
 #include <iostream>
 #include <utility>
 using namespace std;
-// main function is
+// main function
 int main() {
     int a = 1, b = 55;
     swap(a, b);
